@@ -26,11 +26,21 @@ Shelly smart relay over HTTP to open a gate.
 
 ## Build
 
+### Via GitHub Actions (easiest — no local toolchain)
+
+Push to `main` / `master` or run the workflow manually. The workflow `Build Android APK`
+generates a debug keystore, builds debug + release APKs, and uploads them as artifacts
+(`gate-opener-s22-debug`, `gate-opener-s22-release`), retained 30 days. Download, unzip,
+and `adb install -r app-debug.apk` or side-load via Samsung My Files.
+
+### Locally (Android Studio or CLI)
+
 ```powershell
-./gradlew assembleDebug
+gradle assembleDebug
 ```
 
-Debug APK will be in `app/build/outputs/apk/debug/`.
+Debug APK: `app/build/outputs/apk/debug/app-debug.apk`.
+Android Studio will auto-sync Gradle and provide its own debug keystore.
 
 ## First-run setup on the S22
 
