@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gate Opener</string>
+    <string name="service_running">Gate Opener Active</string>
+
+    <string name="status_running">Service: RUNNING</string>
+    <string name="status_stopped">Service: STOPPED</string>
+
+    <string name="section_status">Status</string>
+    <string name="section_shelly">Shelly Settings</string>
+    <string name="section_network">Network Config</string>
+    <string name="section_whitelist">Whitelist (one number per line)</string>
+    <string name="section_actions">Actions</string>
+    <string name="section_log">Activity Log</string>
+    <string name="section_setup">Setup Guide (Samsung S22)</string>
+
+    <string name="hint_shelly_url">Shelly URL</string>
+    <string name="hint_shelly_endpoint">Endpoint</string>
+    <string name="hint_shelly_method">HTTP Method</string>
+    <string name="hint_shelly_payload">Payload (ON)</string>
+    <string name="hint_net_url">Network config URL</string>
+    <string name="hint_net_user">Username (optional)</string>
+    <string name="hint_net_pass">Password (optional)</string>
+    <string name="hint_whitelist">+32…</string>
+
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_test">Test Gate</string>
+    <string name="btn_reload_local">Reload Local</string>
+    <string name="btn_reload_network">Reload Network</string>
+    <string name="btn_request_role">Set as Call Screening app</string>
+    <string name="btn_request_battery">Disable battery optimization</string>
+
+    <string name="log_empty">(no activity yet)</string>
+    <string name="version_format">Version %1$s</string>
+
+    <string name="toast_saved">Settings saved</string>
+    <string name="toast_role_granted">Call screening role granted</string>
+    <string name="toast_role_denied">Call screening role denied</string>
+    <string name="toast_role_already">Call screening role already granted</string>
+    <string name="toast_role_unavailable">Call screening role unavailable on this device</string>
+    <string name="toast_battery_already">Battery optimization already disabled</string>
+
+    <string name="setup_guide_body">1. Set as default Call Screening app: Settings → Apps → Default apps → Caller ID &amp; spam → Gate Opener\n2. Disable battery optimization: Settings → Apps → Gate Opener → Battery → Unrestricted\n3. Remove from Sleeping Apps: Settings → Battery → Background usage limits → remove Gate Opener\n4. (Optional) Disable Adaptive Battery: Settings → Battery → Adaptive Battery → Off\n5. (Optional) Lock app in Recents → tap icon → Lock this app</string>
+</resources>
