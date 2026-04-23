@@ -16,7 +16,6 @@ import android.telecom.TelecomManager
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
 import com.microprojects.gateopener.databinding.ActivityMainBinding
 
@@ -174,7 +173,6 @@ class MainActivity : AppCompatActivity() {
             != PackageManager.PERMISSION_GRANTED
         ) needed.add(Manifest.permission.POST_NOTIFICATIONS)
         if (needed.isNotEmpty()) {
-            ActivityCompat.requestPermissions(this, needed.toTypedArray(), 0)
             permissionLauncher.launch(needed.toTypedArray())
         }
     }
